@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "author" content="Mada Ravali">
+        <meta name = "description" content="This is my first program. Hey everyone! Glad to meet you guys.Its my pleasure to meet you guys">
+        <title>This is my first page</title>
+        <link rel="icon" href="html5.png" type="image/x-icon">
+        <link rel="stylesheet" href = "main.css" type="text/css">
+       
+    </head>
+    <body>
+        <h1>Hello World</h1>
+        <p>This is my first program - Hello World</p>
+        <input type="number" id="num1" placeholder="enter a number">
+        <input type="number" id="num2" placeholder="enter a number">
+        <button onclick="sumOf2Numbers()">Add</button>
+        <p id="result"></p>
+        <script>
+            function sumOf2Numbers() {
+            const a = parseInt(document.getElementById("num1").value);
+            const b = parseInt(document.getElementById("num2").value);
+            if(isNaN(a) || isNaN(b)) {
+                document.getElementById("result").textContent="Please enter a valid value";
+            } else {
+                var c = a+b;
+                document.getElementById("result").textContent="Result "+c;
+            }   
+            }
+        </script>
+    </body>
+    </html>
+
